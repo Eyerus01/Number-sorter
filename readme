@@ -1,0 +1,24 @@
+Number Sorter
+Description
+
+This is a simple web app that lets you choose five numbers and sort them in order.
+
+How it works
+Select numbers from the dropdown menus.
+Click the Sort button.
+The sorted numbers will appear in the output section.
+Example
+
+Input:
+[8, 2, 4, 10, 3]
+
+Output:
+[2, 3, 4, 8, 10]
+
+Files
+index.html – structure of the app
+styles.css – design
+script.js – sorting logic
+How to use
+
+Open index.html in your browser, choose numbers, and click Sort.
